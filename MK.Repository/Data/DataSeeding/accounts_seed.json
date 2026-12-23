@@ -1,0 +1,56 @@
+[
+  {
+    "FullName": "Demo User 1",
+    "Email": "demo1@example.com",
+    "UserName": "demo1@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Owner"
+  },
+  {
+    "FullName": "Demo User 2",
+    "Email": "demo2@example.com",
+    "UserName": "demo2@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Manager"
+  },
+  {
+    "FullName": "Demo User 3",
+    "Email": "demo3@example.com",
+    "UserName": "demo3@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Admin"
+  },
+  {
+    "FullName": "Demo User 4",
+    "Email": "demo4@example.com",
+    "UserName": "demo4@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Editor"
+  },
+  {
+    "FullName": "Demo User 5",
+    "Email": "demo5@example.com",
+    "UserName": "demo5@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Customer Support"
+  },
+  {
+    "FullName": "Demo User 6",
+    "Email": "demo6@example.com",
+    "UserName": "demo6@example.com",
+    "Password": "DemoOnly-ChangeMe123!",
+    "EmailConfirmed": true,
+    "Status": "Active",
+    "Role": "Customer"
+  }
+]
